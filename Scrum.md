@@ -12,7 +12,7 @@
 - [x] 팀 회의
 - [x] 백엔드 요구사항 분석
 - [x] API 개발자 계정 등록
-- [ ] Mock API 생성
+- [x] Mock API 생성
 
 #### 📢Talk Talk
 
